@@ -424,3 +424,7 @@ nav .sub a:hover{background:var(--bg);color:var(--gold)}
   .core-card .inner{padding:1.75rem}
   .pillar ul{grid-template-columns:1fr}
 }
+
+/* hero: show full towers photo after stats removal */
+.hero.photo{min-height:640px;background-position:center bottom}
+@media (max-width:760px){.hero.photo{min-height:0;padding-bottom:11rem;background-position:30% bottom}}
