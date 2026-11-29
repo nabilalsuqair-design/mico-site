@@ -208,7 +208,7 @@ nav .sub a{display:block;padding:.55rem .85rem;border-radius:8px;font-size:.9rem
 nav .sub a::after{display:none}
 nav .sub a:hover{background:var(--bg);color:var(--gold)}
 
-.hero.photo{background:var(--navy) url("/hero.jpg") center/cover no-repeat}
+.hero.photo{background:var(--navy) url("/apt-hero.jpg") center/cover no-repeat}
 .hero.photo::before{background:linear-gradient(90deg,rgba(15,46,68,.25) 0%,rgba(15,46,68,.7) 50%,rgba(15,46,68,.9) 100%)}
 [dir=ltr] .hero.photo::before{background:linear-gradient(270deg,rgba(15,46,68,.25) 0%,rgba(15,46,68,.7) 50%,rgba(15,46,68,.9) 100%)}
 
