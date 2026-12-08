@@ -108,3 +108,4 @@ body:not(.rtl) .hero:before{background:linear-gradient(270deg,rgba(15,46,68,0) 3
 .hero h1,.hero .slogan{text-shadow:0 2px 16px rgba(0,0,0,.45)}
 @media(max-width:820px){.hero{min-height:78vh;background-position:32% 30%;align-items:flex-end;padding:0 0 48px}
 .hero:before,body.rtl .hero:before,body:not(.rtl) .hero:before{background:linear-gradient(180deg,rgba(15,46,68,0) 40%,rgba(15,46,68,.85))}}
+@media(min-width:821px){.hero{min-height:0;max-height:none;aspect-ratio:1400/900;background-size:cover;background-position:center;padding:0}}
