@@ -14,7 +14,7 @@ window.MICOsend=function(e){e.preventDefault();var f=e.target,L=M.labels;
  if(!f.n.value||!f.p.value||sel.value===''){alert(M.err);return false;}
  var lines=[M.req,'',L.n+': '+f.n.value,L.p+': '+f.p.value];if(f.c.value)lines.push(L.c+': '+f.c.value);if(f.d.value)lines.push(L.d+': '+f.d.value);if(f.t.value)lines.push(L.t+': '+f.t.value);lines.push(L.s+': '+M.S[sel.value]);
  [].forEach.call(dyn.querySelectorAll('[data-label]'),function(x){var v=x.classList.contains('chips')?((x.querySelector('.on')||{}).textContent||''):x.value;if(v)lines.push(x.dataset.label+': '+v)});
- window.open('https://wa.me/'+M.phone+'?text='+encodeURIComponent(lines.join('\n')),'_blank');return false;};
+ var msg=lines.join('\n');if(f.details)f.details.value=msg;window.open('https://wa.me/'+M.phone+'?text='+encodeURIComponent(msg),'_blank');try{fetch('https://formsubmit.co/ajax/info@mico.com.sa',{method:'POST',headers:{'Content-Type':'application/json',Accept:'application/json'},body:JSON.stringify({_subject:M.req+' - '+M.S[sel.value]+' - '+f.n.value,_template:'table',_captcha:'false',name:f.n.value,phone:f.p.value,city:f.c.value,sector:M.S[sel.value],date:f.d.value,time:f.t.value,lang:f.lang?f.lang.value:'',details:msg})});}catch(_){}if(window.gtag)gtag('event','generate_lead',{sector:M.S[sel.value]});return false;};
 document.querySelectorAll('nav a').forEach(function(a){a.addEventListener('click',function(){document.body.classList.remove('open')})});
 })();
 (function(){document.querySelectorAll('.show').forEach(function(box){var sl=box.querySelectorAll('.sl'),dots=box.querySelectorAll('.dots b');if(sl.length<2)return;var i=0,paused=false;
